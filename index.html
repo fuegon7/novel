@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="title"></title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Share+Tech+Mono&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<div class="scanlines" aria-hidden="true"></div>
+
+<!-- ── LANGUAGE TOGGLE ── -->
+<div class="lang-toggle" role="group" aria-label="Cambiar idioma / Change language">
+  <button class="lang-btn active" id="btn-es" onclick="setLang('es')" aria-pressed="true">ES</button>
+  <div class="lang-divider" aria-hidden="true"></div>
+  <button class="lang-btn" id="btn-en" onclick="setLang('en')" aria-pressed="false">EN</button>
+</div>
+
+
+<!-- ════════════════════════
+     PORTADA / COVER
+════════════════════════ -->
+<header class="cover" id="inicio">
+  <div class="glitch-wrap">
+    <h1 data-i18n="title"></h1>
+  </div>
+
+  <p class="cover-subtitle" data-i18n="subtitle"></p>
+
+  <div class="rule"></div>
+
+  <blockquote class="cover-epigraph">
+    <span data-i18n="epigraph"></span>
+    <span class="attr">— Arthur Schopenhauer</span>
+  </blockquote>
+
+  <a class="scroll-hint" href="#indice">
+      <span data-i18n="read"></span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+  </a>
+</header>
+
+
+<!-- ════════════════════════
+     ÍNDICE / INDEX
+════════════════════════ -->
+<nav class="toc-section" id="indice">
+  <div class="section-label">
+    <span data-i18n="index"></span>
+  </div>
+
+  <ul class="toc-list" role="list">
+    <li class="toc-item">
+      <a class="toc-link" href="#capitulo-1">
+        <span class="toc-num">01</span>
+        <span class="toc-title" data-i18n="chapter1_title"></span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- ════════════════════════
+     CAPÍTULO 1 — VACÍO
+════════════════════════ -->
+<article class="chapter" id="capitulo-1" data-chapter="chapter-01">
+  <header class="chapter-header">
+    <span class="chapter-num" data-i18n="chapter_num"></span>
+    <h2 class="chapter-title" data-i18n="chapter_title"></h2>
+    <div class="chapter-rule"></div>
+  </header>
+
+  <div id="chapter-content-1" class="chapter-content">
+    <!-- JS cargará el contenido aquí -->
+  </div>
+
+  <nav class="chapter-nav">
+    <a href="#indice"><span data-i18n="back_to_index"></span></a>
+    <span class="text-accent">01/??</span>
+    <a href="#capitulo-2"><span data-i18n="next"></span></a>
+  </nav>
+</article>
+
+<!-- ════════════════════════
+     FOOTER
+════════════════════════ -->
+<footer>
+  <p>[ SIN TÍTULO ] &nbsp;·&nbsp; <a href="https://github.com/tu-usuario/tu-repo" target="_blank" rel="noopener">github</a></p>
+  <p class="mt-sm" style="font-size:10px; opacity:0.5;">
+    <span data-lang="es">todos los derechos reservados</span>
+    <span data-lang="en">all rights reserved</span>
+  </p>
+</footer>
+
+</body>
+</html>

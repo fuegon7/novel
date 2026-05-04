@@ -1,0 +1,20 @@
+{
+  "title": "[ Desde mi lado del cristal ]",
+  "subtitle": "una novela",
+  "epigraph": "Toda felicidad es quimérica, mientras que el sufrimiento es real",
+  "read": "LEER",
+
+  "index": "Índice",
+  "back_to_index": "← Índice",
+  "next": "Siguiente →",
+  "previous": "← Anterior",
+  "top": "↑ Inicio",
+
+  "chapter1_title": "Vacío",
+  "chapter2_title": "Ella",
+  "chapter3_title": "Ilusión",
+  "chapter4_title": "La grieta",
+  "chapter5_title": "Traición",
+  "chapter6_title": "El suelo",
+  "chapter7_title": "Tarde"
+}
