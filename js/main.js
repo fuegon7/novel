@@ -6,7 +6,7 @@ let currentLang = 'es';
 
 async function loadLang(lang) {
     try {
-        const res = await fetch(`./locales/${lang}/${lang}.json`);
+        const res = await fetch(`./locales/${lang}.json`);
         if (!res.ok) throw new Error('Language file not found');
 
         const translations = await res.json();

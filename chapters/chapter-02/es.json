@@ -1,165 +1,55 @@
 {
   "chapter_num": "02",
-  "chapter_title": "Marcos",
+  "chapter_title": "El primer ataque",
   "content": [
-    {
-      "type": "p",
-      "text": "No sé cómo nos hicimos amigos."
-    },
-    {
-      "type": "p",
-      "text": "Lo he intentado recordar muchas veces y no encuentro el momento exacto. No hubo una conversación que lo cambiara todo, ni una noche que sellara algo. Simplemente en algún punto dejamos de ser dos desconocidos y nos convertimos en esto — en lo que sea que éramos — sin que ninguno de los dos lo decidiera conscientemente."
-    },
-    {
-      "type": "p",
-      "text": "Creo que fue precisamente por eso. Porque ninguno lo forzó. Ninguno necesitó que el otro fuera algo que no era."
-    },
-    {
-      "type": "p",
-      "text": "Marcos era callado. No de los que no tienen nada dentro — de los que tienen demasiado y no saben cómo sacarlo. Cuando se acercaba demasiado a algo real, hacía un chiste. Uno malo, a veces. Una ironía seca que cortaba la conversación justo antes de que se volviera verdad. Yo lo dejaba. Entendía el gesto porque yo hacía lo mismo, solo que en silencio."
-    },
-    {
-      "type": "p",
-      "text": "Era frío y era cercano al mismo tiempo, que es una combinación difícil de leer. Muchas veces no sabía bien qué estaba pensando, ni si lo que decía era lo que quería decir o una capa encima de lo que quería decir. Pero había algo por debajo de todo eso que yo reconocía. Algo que no necesitaba que me lo explicara."
-    },
-    {
-      "type": "p",
-      "text": "Hablamos del tema pocas veces. De cómo éramos de verdad, de lo que cargábamos. Pocas veces, y nunca las suficientes. Siempre quedaba algo sin decir, y los dos lo sabíamos, y ninguno empujaba."
-    },
-    {
-      "type": "whisper",
-      "text": "Quizás por eso nos entendíamos. Porque los dos sabíamos lo que era tener cosas que no caben en palabras."
-    },
-    {
-      "type": "p",
-      "text": "Lo que sí sabía era esto: cuando estaba, {bold:estaba}. Sin el teléfono en la mano, sin mirar hacia otro lado, sin esa energía de estar pensando en irse. Presente de una manera que la gente cálida y habladora raramente lo es, porque la gente cálida y habladora muchas veces está tan ocupada llenando el silencio que nunca llega a estar del todo."
-    },
-    {
-      "type": "p",
-      "text": "Marcos dejaba el silencio quieto. Y yo, que llevaba años sin saber qué hacer con el ruido de mi propia cabeza, descubrí que en su silencio el mío pesaba menos."
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "p",
-      "text": "Nos conocimos en un momento en que los dos estábamos solos. No solos de esa noche, solos de verdad — del tipo de soledad que llevas tiempo cargando y que ya no recuerdas cómo empezó. No lo hablamos. No hacía falta."
-    },
-    {
-      "type": "p",
-      "text": "Había algo en la forma en que los dos mirábamos las cosas desde fuera, en la misma distancia con respecto al mundo, que lo decía todo sin palabras."
-    },
-    {
-      "type": "broken-quote",
-      "text": "El vacío nos unió. No la afinidad, no los intereses comunes, no las conversaciones que duran hasta las cuatro de la mañana. El vacío.",
-      "tag": "// así empezó"
-    },
-    {
-      "type": "p",
-      "text": "Que es quizás la forma más honesta de unirse a alguien, porque no hay expectativas que sostener, no hay una versión idealizada del otro que proteger."
-    },
-    {
-      "type": "p",
-      "text": "Con Marcos era lo que era. Y lo que era, era suficiente. Durante mucho tiempo fue suficiente."
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "p",
-      "text": "Lo que Marcos significaba para mí era algo que no sabía articular entonces y que ahora, mirando atrás, tampoco sé muy bien cómo nombrar."
-    },
-    {
-      "type": "p",
-      "text": "No era compañía exactamente. No era apoyo, no en el sentido en que la gente usa esa palabra. Era más parecido a una prueba. Una evidencia pequeña y constante de que yo existía para alguien. De que había al menos una persona en el mundo que sabía mi nombre, que sabía dónde vivía, que notaría si desaparecía."
-    },
-    {
-      "type": "p",
-      "text": "Cuando tienes mucho eso parece poco. Cuando no tienes nada, {bold:eso es todo}."
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "p",
-      "text": "Pero mi cabeza nunca me dejaba tenerlo en paz."
-    },
-    {
-      "type": "p",
-      "text": "Había noches, muchas noches, en que la mente empezaba a trabajar contra mí. Empezaba despacio, casi sin que me diera cuenta — un pensamiento pequeño, casi razonable."
-    },
-    {
-      "type": "whisper",
-      "text": "¿Para qué le llamo? No va a querer saber nada."
-    },
-    {
-      "type": "whisper",
-      "text": "Seguro que está mejor sin mí molestando. Seguro que cuando quedamos lo hace por compromiso. Seguro que si dejara de escribirle, no escribiría él."
-    },
-    {
-      "type": "p",
-      "text": "Y luego el espiral. Porque mi cabeza no sabía hacer las cosas a medias."
-    },
-    {
-      "type": "scream",
-      "text": "No tengo amigos de verdad. Marcos no es mi amigo de verdad. Soy una carga. Soy alguien con quien queda porque no sabe cómo decir que no."
-    },
-    {
-      "type": "p",
-      "text": "Lo pensaba con una convicción absoluta. Lo sentía como verdad, como algo que acababa de descubrir y que siempre había estado ahí. Y desde ahí era muy fácil el siguiente paso — alejarse. No llamar. No escribir. Desaparecer un poco para ver si alguien lo notaba."
-    },
-    {
-      "type": "p",
-      "text": "Marcos lo notaba. Siempre lo notaba. Me mandaba un mensaje corto, sin drama, sin preguntar qué había pasado."
-    },
-    {
-      "type": "letter",
-      "date": "cualquier semana · cualquier mes",
-      "text": "¿Quedamos esta semana?",
-      "sign": "— Marcos"
-    },
-    {
-      "type": "p",
-      "text": "Tres palabras. Y yo desde el otro lado con los ojos húmedos sin saber muy bien por qué, sintiéndome el ser humano más miserable del planeta por haber dudado de él, prometiéndome que no volvería a hacerlo."
-    },
-    {
-      "type": "whisper",
-      "text": "Volvía a hacerlo. Siempre volvía a hacerlo."
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "p",
-      "text": "Eso era lo que la soledad me hacía. No solo me vaciaba — me convencía de que el vacío era lo único real, y que todo lo demás era ilusión o error o lástima disfrazada de afecto."
-    },
-    {
-      "type": "p",
-      "text": "Me convencía de que no merecía lo que tenía."
-    },
-    {
-      "type": "p",
-      "text": "Y la parte más cruel era esta: que cuando la cabeza me decía {whisper:Marcos no te quiere}, una parte de mí casi prefería creerlo. Porque si no me quería, al menos tenía sentido. Al menos había una razón para estar solo."
-    },
-    {
-      "type": "broken-quote",
-      "text": "Si me quería, entonces el problema era yo.",
-      "tag": "// conclusión inevitable"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "p",
-      "text": "Dos personas solitarias que se encontraron en medio del vacío."
-    },
-    {
-      "type": "p",
-      "text": "Eso éramos."
-    },
-    {
-      "type": "whisper",
-      "text": "Y durante un tiempo, eso fue suficiente para seguir."
-    }
+    { "type": "p", "text": "Hubo una época en que bebía." },
+    { "type": "p", "text": "No de la manera en que la gente dice que bebe — los fines de semana, en reuniones, para celebrar algo. Bebía solo, en casa, despacio, como quien toma una medicina que sabe que no cura nada pero que al menos apaga el volumen un poco. Durante semanas. A veces durante meses. Hasta que un día me miraba al espejo y algo en mí decidía que no, que hasta aquí, y lo dejaba. Sin drama, sin programa, sin contárselo a nadie. Lo dejaba y esperaba la siguiente vez." },
+    { "type": "whisper", "text": "Siempre había una siguiente vez." },
+    { "type": "p", "text": "No lo llamaba alcoholismo porque alcoholismo era otra cosa, era otra gente, era un problema que se nombraba y se trataba y se confesaba en voz alta. Lo mío era más silencioso. Lo mío era una forma de gestionar lo que no sabía gestionar de otra manera — el peso constante, el ruido de la cabeza, la sensación de estar siempre un poco fuera de sitio. El alcohol no lo arreglaba. Pero hacía que importara menos durante unas horas. Y a veces unas horas era todo lo que necesitaba para llegar al día siguiente." },
+    { "type": "p", "text": "En una de esas etapas apareció ella." },
+    { "type": "p", "text": "No voy a darle nombre. No porque no lo tuviera — lo tenía, y era bonito, y lo pensé muchas veces — sino porque nombrarla la haría más real de lo que necesito que sea ahora mismo. Era una chica. Era alguien que sonreía de una manera que me resultaba difícil no mirar. Y en el momento más equivocado, en la etapa más baja, con el cuerpo lleno de algo que no era yo del todo, empecé a creer que quizás algo podía cambiar." },
+    { "type": "p", "text": "Eso fue el error. No ella — yo. Creer, en ese estado, que merecía algo bueno." },
+    { "type": "divider" },
+    { "type": "p", "text": "Lo que siguió no fue una historia de amor. Fue un malentendido mutuo que duró lo suficiente para que yo me ilusionara y lo suficiente para que ella viera lo que había debajo de la ilusión." },
+    { "type": "p", "text": "Vio el alcohol. No como yo lo veía — como algo temporal, controlable, mío — sino como lo que era desde fuera: alguien que necesitaba beber para funcionar y que no lo estaba manejando. No me lo dijo con crueldad. Me lo dijo con la claridad de alguien que ha aprendido a cuidarse, que sabe reconocer cuando una situación le va a costar más de lo que puede dar." },
+    { "type": "p", "text": "Se alejó por su propio bienestar." },
+    { "type": "p", "text": "Eso era lo correcto. Lo sé ahora y lo sabía entonces, en algún lugar detrás de todo lo demás. Pero saber que algo es correcto no lo hace menos doloroso. A veces lo hace más — porque no puedes enfadarte, no puedes culpar a nadie, no puedes construir una narrativa donde tú eres la víctima y alguien más es el malo. Solo puedes quedarte con la verdad, que es que ella se fue porque yo era así, y yo era así porque algo en mí llevaba mucho tiempo sin funcionar bien." },
+    { "type": "p", "text": "Esa noche bebí más que nunca. No con rabia. Con una calma extraña, casi clínica, como si estuviera observando a alguien que no era del todo yo." },
+    { "type": "p", "text": "Y en algún momento de esa noche, sin avisar, sin motivo nuevo, el cuerpo dijo basta." },
+    { "type": "divider" },
+    { "type": "p", "text": "No sé cómo describirlo para que tenga sentido si no lo has vivido." },
+    { "type": "p", "text": "El corazón de repente a una velocidad que no reconocía como mía. El pecho cerrándose hacia dentro como si alguien apretara desde fuera. Las manos sudando. La cabeza demasiado nítida y demasiado grande al mismo tiempo, como si el mundo hubiera subido de resolución de golpe y yo no tuviera capacidad para procesarlo." },
+    { "type": "p", "text": "Pensé que me estaba muriendo. No como metáfora — de verdad. Con una convicción absoluta y fría pensé que algo se había roto dentro y que esto era el final." },
+    { "type": "p", "text": "Me quedé en el suelo del baño durante no sé cuánto tiempo. La espalda contra la bañera, las rodillas contra el pecho, esperando. No sabía qué esperaba. Que pasara, supongo. Que el cuerpo se cansara de tener miedo." },
+    { "type": "p", "text": "Pasó. Tardó, pero pasó." },
+    { "type": "p", "text": "Me quedé después en el suelo un rato más, no porque no pudiera levantarme sino porque no quería. Porque levantarme significaba continuar, y en ese momento continuar me parecía una tarea demasiado grande para alguien que acababa de descubrir que su propio cuerpo podía convertirse en enemigo sin previo aviso." },
+    { "type": "divider" },
+    { "type": "p", "text": "Al día siguiente no bebí." },
+    { "type": "p", "text": "Llamé a alguien que conocía — de esos conocidos que tienes para ciertas cosas y no para otras — para preguntarle si tenía algo. Lo más fuerte que pudiera conseguir, de lo poco que una persona normal puede encontrar si sabe dónde mirar. No contestó. Llamé a otro del mismo tipo. Tenía algo diferente a lo que había pedido — más lento, más envolvente, de los que no destrozan el cuerpo de golpe sino que lo van alejando de sí mismo poco a poco. En ese momento me daba igual. Lo que quería era salir de mi cabeza, y lo que me ofrecía prometía exactamente eso. Fui a buscarlo porque después de esa noche en el suelo del baño ya no me importaba demasiado el cómo." },
+    { "type": "p", "text": "Volví a casa con una bolsa pequeña que dejé encima de la mesa." },
+    { "type": "p", "text": "La miré durante semanas — cada mañana cuando me levantaba, cada noche antes de intentar dormir, cada vez que pasaba por la cocina y estaba ahí, quieta, sin pedirme nada, esperando. Hubo noches en que la cogí. En que la tuve en la mano y noté el peso mínimo que tenía, que era casi nada, que era casi ridículo que algo tan pequeño pudiera importar tanto." },
+    { "type": "whisper", "text": "La dejé. La mayoría de las veces la dejé." },
+    { "type": "divider" },
+    { "type": "p", "text": "Esas semanas fueron las peores que recuerdo." },
+    { "type": "p", "text": "No comía. No de manera dramática, no como una decisión — simplemente el cuerpo no pedía nada y yo no tenía energía para ofrecerle algo que no me había pedido. Comía lo mínimo para no caerme. A veces menos que eso." },
+    { "type": "p", "text": "No dormía. O dormía en fragmentos cortos que no descansaban, que me dejaban más agotado que el insomnio. Me despertaba a las tres, a las cuatro, con el corazón ya acelerado antes de que tuviera tiempo de recordar por qué, y me quedaba mirando el techo esperando que algo cambiara. Nada cambiaba." },
+    { "type": "p", "text": "Funcionaba. Esa es la palabra. Funcionaba al límite, en el mínimo posible, como una máquina que sigue encendida no porque tenga combustible sino porque nadie ha apretado el botón de apagado todavía. Iba al trabajo. Contestaba mensajes. Hacía lo necesario para que nadie preguntara. Y por dentro esperaba que el cuerpo cediera por sí mismo. Que la ansiedad se cansara de sostenerse." },
+    { "type": "broken-quote", "text": "No pasó.", "tag": "// nunca pasó" },
+    { "type": "p", "text": "Eso fue lo que más me desconcertó. Que no pasara. Que el cuerpo pudiera mantenerse en ese estado durante semanas sin resolverse, sin explotar, sin rendirse. Que la ansiedad no tuviera fondo visible, que pudiera seguir generándose desde dentro sin necesitar nada nuevo. Solo el bucle. Solo el ruido. Indefinidamente." },
+    { "type": "divider" },
+    { "type": "p", "text": "La usé. No voy a construir una historia donde no lo hice." },
+    { "type": "p", "text": "La primera vez fue una noche de la tercera semana, o la cuarta — ya había perdido la cuenta. No fue una decisión. Fue la ausencia de una decisión, que es diferente. Simplemente llegó un momento en que ya no tuve energía para seguir diciéndome que no." },
+    { "type": "p", "text": "No fue lo que esperaba. No hubo alivio, no hubo distancia agradable, no hubo nada que se pareciera a estar bien. Lo que hubo fue silencio — un silencio extraño dentro de la cabeza donde normalmente había ruido, pero no un silencio limpio sino uno opaco, como pensar a través de algo espeso que no dejaba que nada llegara del todo. El cerebro intentando funcionar y no pudiendo. Las ideas a medio formar, los pensamientos que empezaban y no terminaban, el tiempo volviéndose difícil de medir." },
+    { "type": "p", "text": "Y debajo de todo eso, sin que yo lo eligiera, sin que lo pensara, el cuerpo llorando." },
+    { "type": "p", "text": "No de una manera que yo controlara. Era anterior a la decisión, anterior al pensamiento — algo físico que salía solo, como si el cuerpo aprovechara que la cabeza estaba ocupada en otra parte para decir lo que yo no le dejaba decir cuando estaba consciente del todo. Me daba cuenta a veces, a mitad, de que tenía la cara mojada sin recordar haber empezado." },
+    { "type": "p", "text": "Lo hice un par de veces más. Cada vez igual — no risas, no alivio, no escapatoria. Solo ese silencio opaco y el cuerpo llorando por debajo, insistente, como si supiera algo que yo me negaba a escuchar cuando estaba sobrio." },
+    { "type": "p", "text": "La última vez lo dejé a medias. No sé por qué. Solo sé que en algún momento de esa noche algo dentro decidió que no, sin consultarme." },
+    { "type": "p", "text": "Al día siguiente lo tiré. No con rabia — con cansancio. Lo envolví, bajé al contenedor de la calle, volví a casa, y me senté en el suelo de la cocina un momento antes de levantarme." },
+    { "type": "whisper", "text": "No fue un momento de claridad. No fue una decisión heroica. Fue solo que ya no quería tener que mirarlo más." },
+    { "type": "divider" },
+    { "type": "p", "text": "El cuerpo nunca cedió por sí mismo." },
+    { "type": "p", "text": "Aprendí, con el tiempo, que no iba a hacerlo. Que la ansiedad no se cansa. Que el bucle puede sostenerse indefinidamente si no hay nada que lo interrumpa desde fuera." },
+    { "type": "broken-quote", "text": "Lo que sí pasó, muy despacio, fue que empecé a acostumbrarme. A vivir dentro de eso. A funcionar con el ruido de fondo como quien aprende a dormir cerca de una carretera.", "tag": "// adaptarse · sobrevivir" },
+    { "type": "whisper", "text": "Que era una forma muy triste de adaptarse. Pero era lo que había." }
   ]
 }

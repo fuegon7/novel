@@ -24,7 +24,7 @@
 <!-- ════════════════════════
      PORTADA / COVER
 ════════════════════════ -->
-<header class="cover" id="inicio">
+<header class="cover" id="start">
   <div class="glitch-wrap">
     <h1 data-i18n="title"></h1>
   </div>
@@ -38,7 +38,7 @@
     <span class="attr">— Arthur Schopenhauer</span>
   </blockquote>
 
-  <a class="scroll-hint" href="#indice">
+  <a class="scroll-hint" href="#index">
       <span data-i18n="read"></span>
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"></polyline>
@@ -50,31 +50,37 @@
 <!-- ════════════════════════
      ÍNDICE / INDEX
 ════════════════════════ -->
-<nav class="toc-section" id="indice">
+<nav class="toc-section" id="index">
   <div class="section-label">
     <span data-i18n="index"></span>
   </div>
 
   <ul class="toc-list" role="list">
     <li class="toc-item">
-      <a class="toc-link" href="#capitulo-1">
+      <a class="toc-link" href="#chapter-1">
         <span class="toc-num">01</span>
         <span class="toc-title" data-i18n="chapter1_title"></span>
       </a>
     </li>
     <li class="toc-item">
-      <a class="toc-link" href="#capitulo-2">
+      <a class="toc-link" href="#chapter-2">
         <span class="toc-num">02</span>
         <span class="toc-title" data-i18n="chapter2_title"></span>
+      </a>
+    </li>
+    <li class="toc-item">
+      <a class="toc-link" href="#chapter-4">
+        <span class="toc-num">04</span>
+        <span class="toc-title" data-i18n="chapter4_title"></span>
       </a>
     </li>
   </ul>
 </nav>
 
 <!-- ════════════════════════
-     CAPÍTULO 1 — VACÍO
+     CHAPTER 1 — Void
 ════════════════════════ -->
-<article class="chapter" id="capitulo-1" data-chapter="chapter-01">
+<article class="chapter" id="chapter-1" data-chapter="chapter-01">
   <header class="chapter-header">
     <span class="chapter-num" data-i18n="chapter_num"></span>
     <h2 class="chapter-title" data-i18n="chapter_title"></h2>
@@ -86,16 +92,37 @@
   </div>
 
   <nav class="chapter-nav">
-    <a href="#indice"><span data-i18n="back_to_index"></span></a>
+    <a href="#index"><span data-i18n="back_to_index"></span></a>
     <span class="text-accent">01 / ??</span>
-    <a href="#capitulo-2"><span data-i18n="next"></span></a>
+    <a href="#chapter-2"><span data-i18n="next"></span></a>
   </nav>
 </article>
 
 <!-- ════════════════════════
-     CAPÍTULO 2 — MARCOS
+     CHAPTER 2 — The first attack
 ════════════════════════ -->
-<article class="chapter" id="capitulo-2" data-chapter="chapter-02">
+<article class="chapter" id="chapter-2" data-chapter="chapter-02">
+  <header class="chapter-header">
+    <span class="chapter-num"></span>
+    <h2 class="chapter-title"></h2>
+    <div class="chapter-rule"></div>
+  </header>
+ 
+  <div id="chapter-content-1" class="chapter-content">
+    <!-- JS cargará el contenido aquí -->
+  </div>
+ 
+  <nav class="chapter-nav">
+    <a href="#chapter-1"><span data-i18n="previous">← Anterior</span></a>
+    <span class="text-accent">02 / ??</span>
+    <a href="#chapter-3"><span data-i18n="next">Siguiente →</span></a>
+  </nav>
+</article>
+
+<!-- ════════════════════════
+     CHAPTER 4 — MARCOS
+════════════════════════ -->
+<article class="chapter" id="chapter-4" data-chapter="chapter-04">
   <header class="chapter-header">
     <span class="chapter-num"></span>
     <h2 class="chapter-title"></h2>
@@ -107,9 +134,9 @@
   </div>
  
   <nav class="chapter-nav">
-    <a href="#capitulo-1"><span data-i18n="previous">← Anterior</span></a>
-    <span class="text-accent">02 / ??</span>
-    <a href="#capitulo-3"><span data-i18n="next">Siguiente →</span></a>
+    <a href="#chapter-1"><span data-i18n="previous">← Anterior</span></a>
+    <span class="text-accent">04 / ??</span>
+    <a href="#chapter-3"><span data-i18n="next">Siguiente →</span></a>
   </nav>
 </article>
 
